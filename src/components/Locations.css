@@ -1,0 +1,350 @@
+
+/* Main Section */
+
+.locations-section {
+  width: 100%;
+  padding: 65px 6% 85px;
+  background: #f7faf7;
+}
+
+.locations-container {
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.locations-heading {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 45px;
+}
+
+.locations-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #087c43;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.locations-heading h2 {
+  font-size: clamp(34px, 3.2vw, 46px);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 12px;
+}
+
+/* Heading Colours */
+
+.location-orange {
+  color: #f28b19;
+}
+
+.location-green {
+  color: #087c43;
+}
+
+/* Decorative Divider */
+
+.location-accent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin: 15px auto;
+}
+
+.location-accent span {
+  height: 5px;
+  border-radius: 10px;
+}
+
+.location-accent span:nth-child(1),
+.location-accent span:nth-child(3) {
+  width: 25px;
+  background: #087c43;
+}
+
+.location-accent span:nth-child(2) {
+  width: 48px;
+  background: #f28b19;
+}
+
+/* Description */
+
+.locations-heading p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #777777;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Branch Grid */
+
+.locations-grid {
+  max-width: 1450px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+/* Branch Card */
+
+.location-card {
+  background: #ffffff;
+  border: 1px solid #e8eee9;
+  border-radius: 18px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: transform 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(8, 124, 67, 0.10);
+}
+
+/* Image */
+
+.location-image {
+  width: 100%;
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  background: #eaf1eb;
+}
+
+.location-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.location-card:hover .location-image img {
+  transform: scale(1.035);
+}
+
+/* Branch Label */
+
+.branch-label {
+  position: absolute;
+  bottom: 17px;
+  left: 18px;
+  background: #ffffff;
+  color: #087c43;
+  padding: 9px 15px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Details */
+
+.location-details {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Branch Title */
+
+.location-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.location-title-row h3 {
+  color: #252525;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.branch-number {
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.branch-number-1 {
+  color: #087c43;
+}
+
+.branch-number-2 {
+  color: #f28b19;
+}
+
+/* Address */
+
+.location-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.location-address svg {
+  flex-shrink: 0;
+  color: #087c43;
+  margin-top: 3px;
+}
+
+/* Description */
+
+.location-description {
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+/* Divider */
+
+.location-divider {
+  width: 100%;
+  height: 1px;
+  background: #eeeeee;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+
+.location-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  text-align: center;
+  padding: 13px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+/* Directions */
+
+.map-button {
+  background: #eaf5ee;
+  color: #087c43;
+  border: 1px solid #d8ebde;
+}
+
+.map-button:hover {
+  background: #087c43;
+  color: #ffffff;
+}
+
+/* Booking */
+
+.booking-button {
+  background: #f28b19;
+  color: #ffffff;
+  border: 1px solid #f28b19;
+}
+
+.booking-button:hover {
+  background: #dc7610;
+  border-color: #dc7610;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+  .locations-grid {
+    gap: 20px;
+  }
+
+  .location-image {
+    height: 250px;
+  }
+
+  .location-details {
+    padding: 20px;
+  }
+
+  .location-title-row h3 {
+    font-size: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .locations-section {
+    padding: 45px 5% 60px;
+  }
+
+  .locations-heading {
+    margin-bottom: 30px;
+  }
+
+  .locations-heading h2 {
+    font-size: 32px;
+  }
+
+  .locations-heading p {
+    font-size: 14px;
+  }
+
+  .locations-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .location-image {
+    height: 230px;
+  }
+
+  .location-details {
+    padding: 20px;
+  }
+
+  .location-title-row h3 {
+    font-size: 19px;
+  }
+
+  .location-button {
+    font-size: 12px;
+    padding: 12px 8px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .location-card,
+  .location-image img,
+  .location-button {
+    transition: none;
+  }
+}

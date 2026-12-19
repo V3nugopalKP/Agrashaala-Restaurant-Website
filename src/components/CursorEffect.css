@@ -1,0 +1,41 @@
+
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: left 0.08s linear, top 0.08s linear;
+}
+
+.cursor-green {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  background: #087c43;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(8, 124, 67, 0.6);
+}
+
+.cursor-orange {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  background: #f28b19;
+  border-radius: 50%;
+  transform: translate(8px, -8px);
+  box-shadow: 0 0 10px rgba(242, 139, 25, 0.7);
+}
+
+/* Hide on touch devices */
+@media (hover: none), (pointer: coarse) {
+  .custom-cursor {
+    display: none;
+  }
+}

@@ -1,0 +1,71 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #292929;
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+/* Chrome, Edge and Safari */
+html::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Smooth section transitions */
+section {
+  scroll-margin-top: 85px;
+}
+
+.reveal-section {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-section.animate-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.reveal-section.animate-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+button,
+a,
+.dish-card,
+.location-card {
+  transition: all 0.3s ease;
+}
